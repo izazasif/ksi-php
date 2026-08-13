@@ -11,7 +11,7 @@ require __DIR__ . '/includes/header.php';
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <p class="eyebrow">Who We Are</p>
-    <h1 class="hero-title">Driving growth across Bangladesh since 2010</h1>
+    <h1 class="hero-title">Driving growth across Bangladesh since 2014</h1>
     <p class="hero-subtitle">A multi-sector company committed to infrastructure, supply, digital content and technology.</p>
   </div>
 </section>
@@ -19,10 +19,10 @@ require __DIR__ . '/includes/header.php';
 <!-- Stats -->
 <section class="stats-bar">
   <div class="container stats-grid">
-    <div><span class="stat-value">15+</span><span class="stat-label">Years of Experience</span></div>
-    <div><span class="stat-value">500+</span><span class="stat-label">Projects Completed</span></div>
+    <div><span class="stat-value">12+</span><span class="stat-label">Years of Experience</span></div>
+    <div><span class="stat-value">10+</span><span class="stat-label">Projects Completed</span></div>
     <div><span class="stat-value">4</span><span class="stat-label">Business Units</span></div>
-    <div><span class="stat-value">50+</span><span class="stat-label">Partner Organizations</span></div>
+    <div><span class="stat-value">8</span><span class="stat-label">Partner Organizations</span></div>
   </div>
 </section>
 

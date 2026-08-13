@@ -1,6 +1,6 @@
 <?php
 $pageTitle = 'KSI Bangladesh (KSIBD) — Multi-Sector Company in Bangladesh';
-$pageDescription = "KSI Bangladesh delivers expert services in First Class Contractor, Supplier, Digital Content and IT. Serving businesses, NGOs and government bodies since 2010.";
+$pageDescription = "KSI Bangladesh delivers expert services in First Class Contractor, Supplier, Digital Content and IT. Serving businesses, NGOs and government bodies since 2014.";
 $activePage = 'home';
 require __DIR__ . '/includes/header.php';
 ?>
@@ -11,7 +11,7 @@ require __DIR__ . '/includes/header.php';
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <p class="eyebrow">Multi-Sector Company</p>
-    <h1 class="hero-title">Driving growth across Bangladesh since 2010</h1>
+    <h1 class="hero-title">Driving growth across Bangladesh since 2014</h1>
     <p class="hero-subtitle">First Class Contractor, Supplier, Digital Content and IT — integrated solutions delivered by local experts.</p>
     <div class="hero-actions">
       <a href="contact.php" class="btn btn-primary">Contact Us</a>
@@ -23,10 +23,10 @@ require __DIR__ . '/includes/header.php';
 <!-- Stats -->
 <section class="stats-bar">
   <div class="container stats-grid">
-    <div><span class="stat-value">15+</span><span class="stat-label">Years of Experience</span></div>
-    <div><span class="stat-value">500+</span><span class="stat-label">Projects Completed</span></div>
+    <div><span class="stat-value">12+</span><span class="stat-label">Years of Experience</span></div>
+    <div><span class="stat-value">10+</span><span class="stat-label">Projects Completed</span></div>
     <div><span class="stat-value">4</span><span class="stat-label">Business Units</span></div>
-    <div><span class="stat-value">50+</span><span class="stat-label">Partner Organizations</span></div>
+    <div><span class="stat-value">8</span><span class="stat-label">Partner Organizations</span></div>
   </div>
 </section>
 
@@ -47,8 +47,8 @@ require __DIR__ . '/includes/header.php';
     </div>
     <div class="split-image-wrap">
       <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=80" alt="KSI Bangladesh team" loading="lazy">
-      <div class="badge-card light"><p class="num">15+</p><p class="cap">Years of Experience</p></div>
-      <div class="badge-card primary"><p class="num">500+</p><p class="cap">Projects Completed</p></div>
+      <div class="badge-card light"><p class="num">12+</p><p class="cap">Years of Experience</p></div>
+      <div class="badge-card primary"><p class="num">10+</p><p class="cap">Projects Completed</p></div>
     </div>
   </div>
 </section>

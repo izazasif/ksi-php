@@ -54,7 +54,7 @@ $fullTitle = ($currentFile === 'index.php') ? $pageTitle : $pageTitle . ' | KSI 
   "alternateName": "KSIBD",
   "url": "https://ksibd.com",
   "logo": "https://ksibd.com/assets/logo/ksi-logo.png",
-  "description": "KSI Bangladesh is a multi-sector company serving First Class Contractor, Supplier, Digital Content and IT across Bangladesh since 2010.",
+  "description": "KSI Bangladesh is a multi-sector company serving First Class Contractor, Supplier, Digital Content and IT across Bangladesh since 2014.",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "House/Flat#GA-5/1,5/2, Mohakhali, Banani",

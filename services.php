@@ -21,8 +21,8 @@ require __DIR__ . '/includes/header.php';
   <div class="container stats-grid">
     <div><span class="stat-value">4</span><span class="stat-label">Business Units</span></div>
     <div><span class="stat-value">12+</span><span class="stat-label">Service Lines</span></div>
-    <div><span class="stat-value">500+</span><span class="stat-label">Projects Done</span></div>
-    <div><span class="stat-value">50+</span><span class="stat-label">Partners</span></div>
+    <div><span class="stat-value">10+</span><span class="stat-label">Projects Done</span></div>
+    <div><span class="stat-value">8</span><span class="stat-label">Partners</span></div>
   </div>
 </section>
 
