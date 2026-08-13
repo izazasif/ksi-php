@@ -1,0 +1,7 @@
+# Real DB credentials — never commit. Generated locally by copying
+# config/db.example.php, or generated at deploy time by CI from secrets.
+config/db.php
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
