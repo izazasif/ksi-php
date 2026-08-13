@@ -7,15 +7,82 @@ if (!isset($activePage)) { $activePage = ''; }
 function navClass($page, $active) {
     return $page === $active ? 'nav-link active' : 'nav-link';
 }
+
+$siteUrl = 'https://ksibd.com';
+$currentFile = basename($_SERVER['PHP_SELF']);
+$canonicalPath = ($currentFile === 'index.php') ? '/' : '/' . $currentFile;
+$canonicalUrl = $siteUrl . $canonicalPath;
+$ogImage = $siteUrl . '/assets/logo/ksi-logo.png';
+$fullTitle = ($currentFile === 'index.php') ? $pageTitle : $pageTitle . ' | KSI Bangladesh';
 ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title><?php echo htmlspecialchars($pageTitle); ?> | KSI Bangladesh</title>
+<title><?php echo htmlspecialchars($fullTitle); ?></title>
 <meta name="description" content="<?php echo htmlspecialchars($pageDescription); ?>">
+<link rel="canonical" href="<?php echo htmlspecialchars($canonicalUrl); ?>">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KSI Bangladesh">
+<meta property="og:title" content="<?php echo htmlspecialchars($fullTitle); ?>">
+<meta property="og:description" content="<?php echo htmlspecialchars($pageDescription); ?>">
+<meta property="og:url" content="<?php echo htmlspecialchars($canonicalUrl); ?>">
+<meta property="og:image" content="<?php echo htmlspecialchars($ogImage); ?>">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="<?php echo htmlspecialchars($fullTitle); ?>">
+<meta name="twitter:description" content="<?php echo htmlspecialchars($pageDescription); ?>">
+<meta name="twitter:image" content="<?php echo htmlspecialchars($ogImage); ?>">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/logo/ksi-logo.png">
+
 <link rel="stylesheet" href="assets/css/style.css">
+
+<?php if ($currentFile === 'index.php'): ?>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "KSI Bangladesh",
+  "alternateName": "KSIBD",
+  "url": "https://ksibd.com",
+  "logo": "https://ksibd.com/assets/logo/ksi-logo.png",
+  "description": "KSI Bangladesh is a multi-sector company serving First Class Contractor, Supplier, Digital Content and IT across Bangladesh since 2010.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "House/Flat#GA-5/1,5/2, Mohakhali, Banani",
+    "addressLocality": "Dhaka",
+    "postalCode": "1212",
+    "addressCountry": "BD"
+  },
+  "contactPoint": [{
+    "@type": "ContactPoint",
+    "telephone": "+8801713266383",
+    "contactType": "customer service",
+    "email": "info@ksibd.com",
+    "areaServed": "BD"
+  }],
+  "sameAs": [
+    "https://www.facebook.com/share/1DhwRxtPxL/"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "KSI Bangladesh",
+  "url": "https://ksibd.com"
+}
+</script>
+<?php endif; ?>
 </head>
 <body>
 

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /config/
+Disallow: /database/
+Disallow: /contact-submit.php
+
+Sitemap: https://ksibd.com/sitemap.xml

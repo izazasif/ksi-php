@@ -1,5 +1,5 @@
 <?php
-$pageTitle = 'Multi-Sector Company in Bangladesh';
+$pageTitle = 'KSI Bangladesh (KSIBD) — Multi-Sector Company in Bangladesh';
 $pageDescription = "KSI Bangladesh delivers expert services in First Class Contractor, Supplier, Digital Content and IT. Serving businesses, NGOs and government bodies since 2010.";
 $activePage = 'home';
 require __DIR__ . '/includes/header.php';
