@@ -287,9 +287,10 @@ button { font: inherit; cursor: pointer; }
 
 .client-logo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 @media (min-width: 640px) { .client-logo-grid { grid-template-columns: repeat(4, 1fr); } }
-.client-logo-card { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; border-radius: 20px; border: 1px solid var(--slate-200); background: var(--white); padding: 28px 20px; box-shadow: 0 1px 2px rgba(0,0,0,0.03); transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s; }
+.client-logo-card { display: flex; flex-direction: column; align-items: center; gap: 14px; border-radius: 20px; border: 1px solid var(--slate-200); background: var(--white); padding: 24px 20px; box-shadow: 0 1px 2px rgba(0,0,0,0.03); transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s; }
 .client-logo-card:hover { border-color: rgba(26,86,219,0.35); box-shadow: 0 12px 28px rgba(26,86,219,0.1); transform: translateY(-3px); }
-.client-logo-card img { height: 72px; max-width: 100%; width: auto; object-fit: contain; border-radius: 8px; }
+.client-logo-card .logo-frame { display: flex; align-items: center; justify-content: center; height: 76px; width: 100%; }
+.client-logo-card .logo-frame img { max-height: 100%; max-width: 100%; width: auto; height: auto; object-fit: contain; border-radius: 8px; }
 .client-logo-card .name { font-size: 12px; font-weight: 700; color: var(--slate-600); text-align: center; line-height: 1.4; }
 
 /* ---------- CTA band ---------- */

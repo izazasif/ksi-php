@@ -139,19 +139,19 @@ require __DIR__ . '/includes/header.php';
     </div>
     <div class="client-logo-grid">
       <div class="client-logo-card">
-        <img src="assets/logo/btv.svg" alt="BTV World" loading="lazy">
+        <div class="logo-frame"><img src="assets/logo/btv.svg" alt="BTV World" loading="lazy"></div>
         <p class="name">BTV World</p>
       </div>
       <div class="client-logo-card">
-        <img src="assets/logo/gob.jpg" alt="Ministry of Information and Broadcasting" loading="lazy">
+        <div class="logo-frame"><img src="assets/logo/gob.jpg" alt="Ministry of Information and Broadcasting" loading="lazy"></div>
         <p class="name">Ministry of Information &amp; Broadcasting</p>
       </div>
       <div class="client-logo-card">
-        <img src="assets/logo/starttech.jpg" alt="StarTech" loading="lazy">
+        <div class="logo-frame"><img src="assets/logo/starttech.jpg" alt="StarTech" loading="lazy"></div>
         <p class="name">StarTech</p>
       </div>
       <div class="client-logo-card">
-        <img src="assets/logo/meghna.png" alt="Meghna Group of Industries" loading="lazy">
+        <div class="logo-frame"><img src="assets/logo/meghna.png" alt="Meghna Group of Industries" loading="lazy"></div>
         <p class="name">Meghna Group of Industries</p>
       </div>
     </div>
