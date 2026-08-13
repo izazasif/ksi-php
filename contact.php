@@ -27,7 +27,7 @@ if (isset($_GET['status'])) {
 <section class="stats-bar">
   <div class="container contact-info-grid">
     <div class="info-card"><div class="icon">📍</div><div><p class="lbl">Address</p><p class="val">House/Flat#GA-5/1,5/2, Mohakhali, Banani, Dhaka-1212</p></div></div>
-    <div class="info-card"><div class="icon">📧</div><div><p class="lbl">Email</p><p class="val">ksibd24@gmail.com</p></div></div>
+    <div class="info-card"><div class="icon">📧</div><div><p class="lbl">Email</p><p class="val">ksibd24@gmail.com · info@ksibd.com</p></div></div>
     <div class="info-card"><div class="icon">📞</div><div><p class="lbl">Phone</p><p class="val">+8801713266383 / +8801729677233</p></div></div>
   </div>
 </section>

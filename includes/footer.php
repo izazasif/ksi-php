@@ -69,6 +69,10 @@
         <span class="ic">📧</span>
         <a href="mailto:ksibd24@gmail.com" class="footer-link">ksibd24@gmail.com</a>
       </div>
+      <div class="footer-contact-item">
+        <span class="ic">📧</span>
+        <a href="mailto:info@ksibd.com" class="footer-link">info@ksibd.com</a>
+      </div>
       <a href="contact.php" class="btn btn-primary btn-sm">Get in Touch</a>
     </div>
 
