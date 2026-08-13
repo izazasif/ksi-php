@@ -157,6 +157,10 @@ button { font: inherit; cursor: pointer; }
 }
 .dropdown-menu a:hover { background: var(--lightblue); color: var(--primary); }
 
+.menu-icon { display: flex; align-items: center; justify-content: center; flex-shrink: 0; height: 30px; width: 30px; border-radius: 9px; background: var(--lightblue); color: var(--primary); }
+.menu-icon svg { height: 16px; width: 16px; }
+.dropdown-menu a:hover .menu-icon, .mobile-group .mobile-link:hover .menu-icon { background: var(--primary); color: var(--white); }
+
 .mobile-toggle {
   display: inline-flex; align-items: center; gap: 8px;
   border: 1px solid var(--slate-200); background: var(--white);
@@ -168,6 +172,7 @@ button { font: inherit; cursor: pointer; }
 .mobile-link:hover { background: var(--slate-100); }
 .mobile-group-title { margin: 12px 0 6px; padding: 0 12px; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; color: var(--slate-400); }
 .mobile-group { border-top: 1px solid var(--slate-100); padding-top: 10px; margin-top: 10px; }
+.mobile-group .mobile-link { display: flex; align-items: center; gap: 10px; }
 .mobile-actions { display: flex; flex-direction: column; gap: 10px; border-top: 1px solid var(--slate-100); padding-top: 16px; margin-top: 16px; }
 
 @media (min-width: 1024px) {
@@ -279,6 +284,13 @@ button { font: inherit; cursor: pointer; }
 .mini-card:hover { border-color: rgba(26,86,219,0.4); box-shadow: 0 8px 20px rgba(26,86,219,0.08); }
 .mini-card .icon { font-size: 28px; }
 .mini-card .name { margin-top: 10px; font-size: 12px; font-weight: 700; color: var(--slate-600); }
+
+.client-logo-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+@media (min-width: 640px) { .client-logo-grid { grid-template-columns: repeat(4, 1fr); } }
+.client-logo-card { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; border-radius: 20px; border: 1px solid var(--slate-200); background: var(--white); padding: 28px 20px; box-shadow: 0 1px 2px rgba(0,0,0,0.03); transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s; }
+.client-logo-card:hover { border-color: rgba(26,86,219,0.35); box-shadow: 0 12px 28px rgba(26,86,219,0.1); transform: translateY(-3px); }
+.client-logo-card img { height: 72px; max-width: 100%; width: auto; object-fit: contain; border-radius: 8px; }
+.client-logo-card .name { font-size: 12px; font-weight: 700; color: var(--slate-600); text-align: center; line-height: 1.4; }
 
 /* ---------- CTA band ---------- */
 .cta-band { background: var(--primary); padding: 64px 0; text-align: center; }

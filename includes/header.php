@@ -49,10 +49,22 @@ function navClass($page, $active) {
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
         </button>
         <div id="businessDropdownMenu" class="dropdown-menu">
-          <a href="business-unit.php#contractor">First Class Contractor</a>
-          <a href="business-unit.php#supplier">Supplier</a>
-          <a href="business-unit.php#it">IT &amp; Technology</a>
-          <a href="business-unit.php#digital-content">Digital Content</a>
+          <a href="business-unit.php#contractor">
+            <span class="menu-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 11 12 4 20 11"/><path d="M6 10v10h12V10"/></svg></span>
+            First Class Contractor
+          </a>
+          <a href="business-unit.php#supplier">
+            <span class="menu-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="1.5"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="12" y1="7" x2="12" y2="20"/></svg></span>
+            Supplier
+          </a>
+          <a href="business-unit.php#it">
+            <span class="menu-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="16" x2="12" y2="20"/></svg></span>
+            IT &amp; Technology
+          </a>
+          <a href="business-unit.php#digital-content">
+            <span class="menu-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="10 8 16 12 10 16" fill="currentColor" stroke="none"/></svg></span>
+            Digital Content
+          </a>
         </div>
       </div>
 
@@ -73,10 +85,22 @@ function navClass($page, $active) {
 
     <div class="mobile-group">
       <p class="mobile-group-title">Business Unit</p>
-      <a href="business-unit.php#contractor" class="mobile-link">First Class Contractor</a>
-      <a href="business-unit.php#supplier" class="mobile-link">Supplier</a>
-      <a href="business-unit.php#it" class="mobile-link">IT &amp; Technology</a>
-      <a href="business-unit.php#digital-content" class="mobile-link">Digital Content</a>
+      <a href="business-unit.php#contractor" class="mobile-link">
+        <span class="menu-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 11 12 4 20 11"/><path d="M6 10v10h12V10"/></svg></span>
+        First Class Contractor
+      </a>
+      <a href="business-unit.php#supplier" class="mobile-link">
+        <span class="menu-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="16" height="13" rx="1.5"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="12" y1="7" x2="12" y2="20"/></svg></span>
+        Supplier
+      </a>
+      <a href="business-unit.php#it" class="mobile-link">
+        <span class="menu-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="16" x2="12" y2="20"/></svg></span>
+        IT &amp; Technology
+      </a>
+      <a href="business-unit.php#digital-content" class="mobile-link">
+        <span class="menu-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="10 8 16 12 10 16" fill="currentColor" stroke="none"/></svg></span>
+        Digital Content
+      </a>
     </div>
   </div>
 </header>

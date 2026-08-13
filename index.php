@@ -137,13 +137,23 @@ require __DIR__ . '/includes/header.php';
       <h2>Our Proud Clients</h2>
       <p>Organizations across Bangladesh that trust KSI for reliable, high-quality services.</p>
     </div>
-    <div class="grid-4">
-      <div class="mini-card"><span class="icon">🏥</span><p class="name">Hospitals &amp; Clinics</p></div>
-      <div class="mini-card"><span class="icon">🎓</span><p class="name">Universities</p></div>
-      <div class="mini-card"><span class="icon">🏫</span><p class="name">Schools &amp; Colleges</p></div>
-      <div class="mini-card"><span class="icon">🏭</span><p class="name">Industrial Sector</p></div>
-      <div class="mini-card"><span class="icon">🏛️</span><p class="name">Government Bodies</p></div>
-      <div class="mini-card"><span class="icon">🤝</span><p class="name">NGOs &amp; INGOs</p></div>
+    <div class="client-logo-grid">
+      <div class="client-logo-card">
+        <img src="assets/logo/btv.svg" alt="BTV World" loading="lazy">
+        <p class="name">BTV World</p>
+      </div>
+      <div class="client-logo-card">
+        <img src="assets/logo/gob.jpg" alt="Ministry of Information and Broadcasting" loading="lazy">
+        <p class="name">Ministry of Information &amp; Broadcasting</p>
+      </div>
+      <div class="client-logo-card">
+        <img src="assets/logo/starttech.jpg" alt="StarTech" loading="lazy">
+        <p class="name">StarTech</p>
+      </div>
+      <div class="client-logo-card">
+        <img src="assets/logo/meghna.png" alt="Meghna Group of Industries" loading="lazy">
+        <p class="name">Meghna Group of Industries</p>
+      </div>
     </div>
   </div>
 </section>
