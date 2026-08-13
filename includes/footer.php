@@ -44,10 +44,10 @@
     <div>
       <h3 class="footer-heading">Business Unit</h3>
       <div class="footer-links">
-        <a href="business-unit.php#contractor" class="footer-link">🏗️ First Class Contractor</a>
-        <a href="business-unit.php#supplier" class="footer-link">📦 Supplier</a>
-        <a href="business-unit.php#it" class="footer-link">💻 IT &amp; Technology</a>
-        <a href="business-unit.php#digital-content" class="footer-link">🎬 Digital Content</a>
+        <a href="business-unit.php#contractor" class="footer-link">First Class Contractor</a>
+        <a href="business-unit.php#supplier" class="footer-link">Supplier</a>
+        <a href="business-unit.php#it" class="footer-link">IT &amp; Technology</a>
+        <a href="business-unit.php#digital-content" class="footer-link">Digital Content</a>
       </div>
     </div>
 

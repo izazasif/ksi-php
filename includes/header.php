@@ -49,10 +49,10 @@ function navClass($page, $active) {
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
         </button>
         <div id="businessDropdownMenu" class="dropdown-menu">
-          <a href="business-unit.php#contractor">🏗️ First Class Contractor</a>
-          <a href="business-unit.php#supplier">📦 Supplier</a>
-          <a href="business-unit.php#it">💻 IT &amp; Technology</a>
-          <a href="business-unit.php#digital-content">🎬 Digital Content</a>
+          <a href="business-unit.php#contractor">First Class Contractor</a>
+          <a href="business-unit.php#supplier">Supplier</a>
+          <a href="business-unit.php#it">IT &amp; Technology</a>
+          <a href="business-unit.php#digital-content">Digital Content</a>
         </div>
       </div>
 
@@ -73,10 +73,10 @@ function navClass($page, $active) {
 
     <div class="mobile-group">
       <p class="mobile-group-title">Business Unit</p>
-      <a href="business-unit.php#contractor" class="mobile-link">🏗️ First Class Contractor</a>
-      <a href="business-unit.php#supplier" class="mobile-link">📦 Supplier</a>
-      <a href="business-unit.php#it" class="mobile-link">💻 IT &amp; Technology</a>
-      <a href="business-unit.php#digital-content" class="mobile-link">🎬 Digital Content</a>
+      <a href="business-unit.php#contractor" class="mobile-link">First Class Contractor</a>
+      <a href="business-unit.php#supplier" class="mobile-link">Supplier</a>
+      <a href="business-unit.php#it" class="mobile-link">IT &amp; Technology</a>
+      <a href="business-unit.php#digital-content" class="mobile-link">Digital Content</a>
     </div>
   </div>
 </header>
